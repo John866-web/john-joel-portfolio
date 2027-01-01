@@ -34,6 +34,18 @@ Featuring a premium dark aesthetic, modern typography, subtle animations, and a 
 
 ---
 
+## 📸 Preview
+
+<img width="1902" height="902" alt="01-hero" src="https://github.com/user-attachments/assets/724b2f41-7e40-495e-87e8-0ddfd6569ec2" />
+<img width="1896" height="582" alt="02-about" src="https://github.com/user-attachments/assets/74a76ed7-aa99-4e47-b2c3-83420f5180f5" />
+<img width="783" height="705" alt="03-projects-1" src="https://github.com/user-attachments/assets/49d97afb-60da-4c10-9844-9225f675ed6c" />
+<img width="1095" height="735" alt="04-projects-2" src="https://github.com/user-attachments/assets/f31d287c-441d-4b81-9fa3-97cf2d7b2b45" />
+<img width="1065" height="810" alt="05-projects-3" src="https://github.com/user-attachments/assets/4526f238-2255-4e34-a8d2-168fee4e5335" />
+<img width="1367" height="750" alt="06-skills" src="https://github.com/user-attachments/assets/d9394a06-ca4e-4595-8524-aef60a5bbe4b" />
+<img width="1801" height="780" alt="07-contact" src="https://github.com/user-attachments/assets/6aa0ff3e-f6b6-4b1c-b0cb-442b1b000aaf" />
+
+---
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
