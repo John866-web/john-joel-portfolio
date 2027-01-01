@@ -2,11 +2,13 @@
 
 A modern, responsive, and visually refined personal portfolio website showcasing my projects, technical interests, skills, and journey as a student developer.
 
-<p align="center">
-  <a href="https://john866-web.github.io/john-joel-portfolio/">
-    <strong>🌐 VIEW LIVE PORTFOLIO ↗</strong>
-  </a>
-</p>
+---
+
+## 🌐 Live Deployment
+
+This project is hosted using **GitHub Pages**.
+
+🔗 **Live Website:** https://john866-web.github.io/john-joel-portfolio/
 
 ---
 
@@ -15,6 +17,8 @@ A modern, responsive, and visually refined personal portfolio website showcasing
 Welcome to my personal portfolio! This website represents my passion for web development, creative design, and building meaningful digital experiences.
 
 Featuring a premium dark aesthetic, modern typography, subtle animations, and a responsive layout, this portfolio offers an engaging way to explore my work and development journey.
+
+---
 
 ## 🚀 Features
 
@@ -28,6 +32,8 @@ Featuring a premium dark aesthetic, modern typography, subtle animations, and a 
 - ✨ **Smooth Animations** – Interactive effects and scroll reveals.
 - ⬆️ **Back-to-Top Navigation** – Easy page navigation.
 
+---
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
@@ -36,6 +42,8 @@ Featuring a premium dark aesthetic, modern typography, subtle animations, and a 
 | CSS3 | Styling, layouts and animations |
 | JavaScript | Interactive functionality |
 | Google Fonts | Modern typography |
+
+---
 
 ## 💼 Featured Projects
 
@@ -51,6 +59,8 @@ Featuring a premium dark aesthetic, modern typography, subtle animations, and a 
 | 08 | Savore Restaurant | Restaurant |
 | 09 | Student Database Management System | Web Application |
 
+---
+
 ## 📂 Project Structure
 
 ```text
@@ -62,6 +72,8 @@ john-joel-portfolio/
 ├── profile.jpg
 └── README.md
 ```
+
+---
 
 ## ⚙️ Run Locally
 
@@ -81,11 +93,7 @@ cd john-joel-portfolio
 
 Open `index.html` in your browser or use the Live Server extension in Visual Studio Code.
 
-## 🌐 Live Deployment
-
-This project is hosted using **GitHub Pages**.
-
-🔗 **Live Website:** https://john866-web.github.io/john-joel-portfolio/
+---
 
 ## 👨‍💻 About Me
 
